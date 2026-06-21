@@ -1,0 +1,22 @@
+DecodeLabs Project 2 - Exploratory Data Analysis Report
+
+Dataset Overview:
+- The dataset was analyzed using Python and Pandas.
+- The structure, columns, and data types were examined.
+
+Statistical Analysis:
+- Basic descriptive statistics such as count, mean, median, minimum, maximum, and standard deviation were calculated.
+
+Trend Analysis:
+- Product trends were analyzed to identify frequently ordered products.
+- Payment methods and order status distributions were examined.
+
+Missing Values:
+- The dataset was checked for missing values.
+
+Outlier Detection:
+- Outliers were detected using the IQR (Interquartile Range) method.
+- A total of 8 outliers were identified in the TotalPrice column.
+
+Conclusion:
+The dataset was successfully analyzed to discover patterns, trends, distributions, and unusual values. The EDA process provided meaningful insights that can support future business decisions and advanced analytics.
